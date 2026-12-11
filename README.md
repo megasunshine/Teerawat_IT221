@@ -1,2 +1,3 @@
 # Teerawat_IT221
-my dummy repo for learning how github works
+ทดลองสร้าง repository ในวิชาการพัฒนาและปฏิบัติการ
+>so that's editing feature
